@@ -6,7 +6,7 @@ Wij zijn team Straw Hats en bestaan uit 4 FDND studenten:
 
 Het doel van dit project is om alle visitekaartjes van de studenten uit klas 1C te tonen van de AD Frontend Design & Development. Wij hebben alle studenten per team gecategoriseerd.
 
-Schetsen
+
 ![image](https://user-images.githubusercontent.com/112856590/189987060-9e755608-27b0-4935-95c3-50d3b2b1b2ab.png)
 
 
@@ -62,6 +62,9 @@ De Wanted posters heb ik de kleuren contrast gekozen en lettertype.
 
 
 ![image](https://user-images.githubusercontent.com/112856292/191802135-c8368f49-3c52-4695-8f66-ed0dcb61a3fb.png)
+
+
+Zo ziet hij eruit op de telefoon.
 
 ## 5.Integreren
 
