@@ -8,6 +8,8 @@ Het doel van dit project is om alle visitekaartjes van de studenten uit klas 1C 
 
 Schetsen
 ![image](https://user-images.githubusercontent.com/112856590/189987060-9e755608-27b0-4935-95c3-50d3b2b1b2ab.png)
+
+
 Van deze moodboard hebben we inspiratie gehaald voor ons squadpage.
 
 # The Development Life Cycle
@@ -17,6 +19,10 @@ Van deze moodboard hebben we inspiratie gehaald voor ons squadpage.
 ## 1.Plannen 
 we hadden de taken verdeelt wie wat zou doen ik zou mijn namelijk bezighouden met de design omdat ik nog niet veel wist over coderen.
 ## 2. Analyse
+
+* Inspiratie van overzicht pagina's
+
+![image](https://user-images.githubusercontent.com/112856590/189987060-9e755608-27b0-4935-95c3-50d3b2b1b2ab.png)
 
 ## 3. Design
 
@@ -43,7 +49,7 @@ we hadden de taken verdeelt wie wat zou doen ik zou mijn namelijk bezighouden me
 ## 4.Bouwen
 
 * De HTML/CSS basis die Jalal heeft gebouwd. De buttons zijn toegevoegd door Maika en Fatih.
-De Wanted posters heb ik gemaakt de kleuren lettertype hebben we samen gedaan
+De Wanted posters heb ik de kleuren contrast gekozen en lettertype.
 ![image](https://user-images.githubusercontent.com/112856590/191760484-54a307b2-4006-476e-9308-688f16eb565d.png)
 
 <BR>
@@ -63,4 +69,4 @@ De Wanted posters heb ik gemaakt de kleuren lettertype hebben we samen gedaan
 
 
 ## 6.Testen
-.we hebben getest op meerde internet browsers werken bij allemaal even goed.
+We hebben getest op meerde internet browsers werken bij allemaal even goed.
