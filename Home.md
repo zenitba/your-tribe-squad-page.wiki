@@ -15,7 +15,7 @@ Van deze moodboard hebben we inspiratie gehaald voor ons squadpage.
 ***
 
 ## 1.Plannen 
-
+we hadden de taken verdeelt wie wat zou doen ik zou mijn namelijk bezighouden met de design omdat ik nog niet veel wist over coderen.
 ## 2. Analyse
 
 ## 3. Design
@@ -43,7 +43,7 @@ Van deze moodboard hebben we inspiratie gehaald voor ons squadpage.
 ## 4.Bouwen
 
 * De HTML/CSS basis die Jalal heeft gebouwd. De buttons zijn toegevoegd door Maika en Fatih.
-
+De Wanted posters heb ik gemaakt de kleuren lettertype hebben we samen gedaan
 ![image](https://user-images.githubusercontent.com/112856590/191760484-54a307b2-4006-476e-9308-688f16eb565d.png)
 
 <BR>
@@ -63,4 +63,4 @@ Van deze moodboard hebben we inspiratie gehaald voor ons squadpage.
 
 
 ## 6.Testen
-.
+.we hebben getest op meerde internet browsers werken bij allemaal even goed.
